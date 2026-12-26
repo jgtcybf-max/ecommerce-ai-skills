@@ -1,0 +1,2556 @@
+[
+  {
+    "id": "douyin-product-image-export",
+    "category": "商品与选款",
+    "purpose": "将商品图按用途整理成清单",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-product-image-export/SKILL.md"
+  },
+  {
+    "id": "douyin-shop-sales-ranking",
+    "category": "商品与选款",
+    "purpose": "读懂店铺榜单的销量口径",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-shop-sales-ranking/SKILL.md"
+  },
+  {
+    "id": "pdd-baiyi-cuishen-table",
+    "category": "商品与选款",
+    "purpose": "将已匹配的同款记录整理成催审表",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": "skills/pdd-baiyi-cuishen-table/SKILL.md"
+  },
+  {
+    "id": "pdd-douyin-review-fill",
+    "category": "商品与选款",
+    "purpose": "核对跨平台同款与规格",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/pdd-douyin-review-fill/SKILL.md"
+  },
+  {
+    "id": "shoe-template-image-fill",
+    "category": "商品与选款",
+    "purpose": "让每一行选品表配到正确的鞋图",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/shoe-template-image-fill/SKILL.md"
+  },
+  {
+    "id": "pdd-shop-switch",
+    "category": "商品与选款",
+    "purpose": "核对当前店铺与工作目标",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/pdd-shop-switch/SKILL.md"
+  },
+  {
+    "id": "douyin-similar-video-finder",
+    "category": "脚本与拍摄",
+    "purpose": "按鞋款展示方式筛对标片",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-similar-video-finder/SKILL.md"
+  },
+  {
+    "id": "douyin-shoe-video-recreate",
+    "category": "脚本与拍摄",
+    "purpose": "把参考视频改写成可拍的女鞋分镜",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-shoe-video-recreate/SKILL.md"
+  },
+  {
+    "id": "douyin-kuaishou-copy",
+    "category": "脚本与拍摄",
+    "purpose": "将一个卖点写成商品卡和口播",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-kuaishou-copy/SKILL.md"
+  },
+  {
+    "id": "douyin-video-script",
+    "category": "脚本与拍摄",
+    "purpose": "让每句带货口播都有画面证据",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": "skills/douyin-video-script/SKILL.md"
+  },
+  {
+    "id": "douyin-womens-shoes-emotion-copy",
+    "category": "脚本与拍摄",
+    "purpose": "让穿搭场景替鞋子说话",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-womens-shoes-emotion-copy/SKILL.md"
+  },
+  {
+    "id": "short-video-copy-script",
+    "category": "脚本与拍摄",
+    "purpose": "把一组素材写成不同叙事的短脚本",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/short-video-copy-script/SKILL.md"
+  },
+  {
+    "id": "daily-editing-tasks",
+    "category": "制作与验收",
+    "purpose": "把货号和参考片整理成剪辑单",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/daily-editing-tasks/SKILL.md"
+  },
+  {
+    "id": "superdirector-batch-shoe-replace",
+    "category": "制作与验收",
+    "purpose": "按镜头安排批量换鞋测试",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/superdirector-batch-shoe-replace/SKILL.md"
+  },
+  {
+    "id": "superdirector-canvas-upload",
+    "category": "制作与验收",
+    "purpose": "为画布导入准备素材对照表",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/superdirector-canvas-upload/SKILL.md"
+  },
+  {
+    "id": "superdirector-canvas-video-replace",
+    "category": "制作与验收",
+    "purpose": "为单条换鞋镜头写替换要求",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/superdirector-canvas-video-replace/SKILL.md"
+  },
+  {
+    "id": "video-splitter",
+    "category": "制作与验收",
+    "purpose": "把一段长片切成连续可校验的小段",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/video-splitter/SKILL.md"
+  },
+  {
+    "id": "prompt-audit",
+    "category": "制作与验收",
+    "purpose": "检查生成提示词和卖点文案",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": "skills/prompt-audit/SKILL.md"
+  },
+  {
+    "id": "daily-work-review",
+    "category": "发布与复盘",
+    "purpose": "把当天的操作分成完成、待验和阻塞",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/daily-work-review/SKILL.md"
+  },
+  {
+    "id": "six-shop-daily",
+    "category": "发布与复盘",
+    "purpose": "把多店日报拆到可核对的单店",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/six-shop-daily/SKILL.md"
+  },
+  {
+    "id": "douyin-multi-browser-publish-cart",
+    "category": "发布与复盘",
+    "purpose": "核对发布账号、作品和商品卡",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/douyin-multi-browser-publish-cart/SKILL.md"
+  },
+  {
+    "id": "local-ai-handoff",
+    "category": "交接与选工具",
+    "purpose": "让下一位接手人看懂上一步",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex",
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": "skills/local-ai-handoff/SKILL.md"
+  },
+  {
+    "id": "handoff-audit",
+    "category": "交接与选工具",
+    "purpose": "检查接手的提示词是否对得上素材",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": "skills/handoff-audit/SKILL.md"
+  },
+  {
+    "id": "tao-commerce-workbench",
+    "category": "交接与选工具",
+    "purpose": "根据交付物选择技能",
+    "edition": "guide",
+    "source": "本项目独立编写的公开版",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": "skills/tao-commerce-workbench/SKILL.md"
+  },
+  {
+    "id": "ad-creative",
+    "category": "选品与内容运营",
+    "purpose": "将同一个购买理由写成不同广告开头，便于对照测试。",
+    "edition": "index",
+    "source": "coreyhaines31/marketingskills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/coreyhaines31/marketingskills",
+    "guide": null
+  },
+  {
+    "id": "customer-research",
+    "category": "选品与内容运营",
+    "purpose": "从访谈和评论中提取买家的原话、顾虑和决策条件。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "ecommerce-ops-agent",
+    "category": "选品与内容运营",
+    "purpose": "串联库存、定价和商品详情的运营分析。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "marketing-loops",
+    "category": "选品与内容运营",
+    "purpose": "把重复进行的营销工作拆成有输入和复核节点的周期任务。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "douyin-obsidian",
+    "category": "选品与内容运营",
+    "purpose": "把有权整理的抖音内容归档成可检索的笔记。",
+    "edition": "index",
+    "source": "zzybrim/douyin-obsidian",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/zzybrim/douyin-obsidian",
+    "guide": null
+  },
+  {
+    "id": "douyin-video-download",
+    "category": "选品与内容运营",
+    "purpose": "整理获准保存的抖音作品，供离线审片。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex",
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "douyin-silent-split",
+    "category": "选品与内容运营",
+    "purpose": "对已授权视频分离画面和音轨，便于独立核对。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "mjc-douyin-content-toolkit",
+    "category": "选品与内容运营",
+    "purpose": "结合抖音作品信息、评论和抽帧研究选题。",
+    "edition": "index",
+    "source": "MJC · 文件署名",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "all-platform-video-extract",
+    "category": "选品与内容运营",
+    "purpose": "整理跨平台授权视频的来源和可用素材。",
+    "edition": "index",
+    "source": "engrecho/all-platform-video-extract",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/engrecho/all-platform-video-extract",
+    "guide": null
+  },
+  {
+    "id": "Humanizer-zh",
+    "category": "选品与内容运营",
+    "purpose": "润色中文初稿，减少生硬的套话。",
+    "edition": "index",
+    "source": "op7418/Humanizer-zh",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": "https://github.com/op7418/Humanizer-zh",
+    "guide": null
+  },
+  {
+    "id": "ai-tone-remover",
+    "category": "选品与内容运营",
+    "purpose": "把过度规整的文字改成更自然的表达。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "cliche-catcher",
+    "category": "选品与内容运营",
+    "purpose": "标出剧本和文案中的陈词滥调并寻找具体替代。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "baoyu-xhs-images",
+    "category": "图文与社媒",
+    "purpose": "把长内容拆成小红书多页配图。",
+    "edition": "index",
+    "source": "jimliu/baoyu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/jimliu/baoyu-skills",
+    "guide": null
+  },
+  {
+    "id": "gbro-cover-design",
+    "category": "图文与社媒",
+    "purpose": "为公众号或笔记制作竖版封面提示词。",
+    "edition": "index",
+    "source": "pyang5166/gbro-cover-design",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/pyang5166/gbro-cover-design",
+    "guide": null
+  },
+  {
+    "id": "guizang-social-card-skill",
+    "category": "图文与社媒",
+    "purpose": "将观点和数据排版为可分享的信息卡。",
+    "edition": "index",
+    "source": "op7418/guizang-social-card-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/op7418/guizang-social-card-skill",
+    "guide": null
+  },
+  {
+    "id": "xiaohongshu-mcp",
+    "category": "图文与社媒",
+    "purpose": "为笔记内容和账号操作提供工具连接。",
+    "edition": "index",
+    "source": "xpzouying/xiaohongshu-mcp",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/xpzouying/xiaohongshu-mcp",
+    "guide": null
+  },
+  {
+    "id": "xiaohongshu-ops",
+    "category": "图文与社媒",
+    "purpose": "规划小红书账号定位、选题和日常运营。",
+    "edition": "index",
+    "source": "Xiangyu-CAS/xiaohongshu-ops-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill",
+    "guide": null
+  },
+  {
+    "id": "xiaohongshu-skills",
+    "category": "图文与社媒",
+    "purpose": "组织小红书检索、阅读和发布相关任务。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-auth",
+    "category": "图文与社媒",
+    "purpose": "核对小红书账号的登录状态和目标身份。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-content-ops",
+    "category": "图文与社媒",
+    "purpose": "结合搜索、笔记详情和识图做竞品对比。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-explore",
+    "category": "图文与社媒",
+    "purpose": "按关键词定位笔记并查阅内容和互动。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-images-ocr",
+    "category": "图文与社媒",
+    "purpose": "逐张提取笔记图片中的文字，保留图片顺序。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-interact",
+    "category": "图文与社媒",
+    "purpose": "处理已获授权的笔记互动请求。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-note-creator",
+    "category": "图文与社媒",
+    "purpose": "将主题扩写成小红书图文草案。",
+    "edition": "index",
+    "source": "comeonzhj/Auto-Redbook-Skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/comeonzhj/Auto-Redbook-Skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-publish",
+    "category": "图文与社媒",
+    "purpose": "准备笔记正文、媒体与话题，按授权处理发布。",
+    "edition": "index",
+    "source": "liangkang/xiaohongshu-skills",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/liangkang/xiaohongshu-skills",
+    "guide": null
+  },
+  {
+    "id": "xhs-visual-director",
+    "category": "图文与社媒",
+    "purpose": "规划笔记封面、内页顺序和视觉风格。",
+    "edition": "index",
+    "source": "ziguishian/xhs-visual-director-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/ziguishian/xhs-visual-director-skill",
+    "guide": null
+  },
+  {
+    "id": "yt-comment",
+    "category": "图文与社媒",
+    "purpose": "判断哪些 YouTube 评论值得回复并起草回应。",
+    "edition": "index",
+    "source": "Jakeschincariol/youtube-agent-skill",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "guide": null
+  },
+  {
+    "id": "rea-video",
+    "category": "审片与制作",
+    "purpose": "区分镜头的实拍、生成、渲染和后期线索，标注判断依据。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "video-master",
+    "category": "审片与制作",
+    "purpose": "将参考视频拆成故事板、关键帧和制作说明。",
+    "edition": "index",
+    "source": "ai-creative-coder/video-master",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/ai-creative-coder/video-master",
+    "guide": null
+  },
+  {
+    "id": "video-understanding",
+    "category": "审片与制作",
+    "purpose": "核对视频中实际能看见和听见的细节。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · video-tool"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "video-use",
+    "category": "审片与制作",
+    "purpose": "通过编程工具安排剪辑、时间线与视频交付。",
+    "edition": "index",
+    "source": "browser-use/video-use",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/browser-use/video-use",
+    "guide": null
+  },
+  {
+    "id": "manim-video",
+    "category": "审片与制作",
+    "purpose": "用数学动画解释图形关系或概念变化。",
+    "edition": "index",
+    "source": "browser-use/video-use",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/browser-use/video-use",
+    "guide": null
+  },
+  {
+    "id": "openfilm",
+    "category": "审片与制作",
+    "purpose": "把创作意图组织为视频制作任务。",
+    "edition": "index",
+    "source": "openfilm/openfilm",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/openfilm/openfilm",
+    "guide": null
+  },
+  {
+    "id": "openmontage",
+    "category": "审片与制作",
+    "purpose": "结合素材和剪辑指令组织可继续修改的视频。",
+    "edition": "index",
+    "source": "OpenMontageInc/OpenMontage",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/OpenMontageInc/OpenMontage",
+    "guide": null
+  },
+  {
+    "id": "jianying-editor",
+    "category": "审片与制作",
+    "purpose": "为剪映工程安排轨道、镜头和字幕。",
+    "edition": "index",
+    "source": "isYangs/jianying-editor-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/isYangs/jianying-editor-skill",
+    "guide": null
+  },
+  {
+    "id": "remotion",
+    "category": "审片与制作",
+    "purpose": "用 React 组件组织可重复渲染的动态图文。",
+    "edition": "index",
+    "source": "Remotion · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "hypit",
+    "category": "审片与制作",
+    "purpose": "根据创作要求组织媒体和画面组件。",
+    "edition": "index",
+    "source": "Hypit · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "dlazy-video-replicate",
+    "category": "审片与制作",
+    "purpose": "提取参考视频的镜头思路，用自有素材规划新片。",
+    "edition": "index",
+    "source": "DLazy 相关工具 · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "media-format-converter-pro",
+    "category": "审片与制作",
+    "purpose": "转换授权媒体的文件格式以适应剪辑工具。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "generate-audio",
+    "category": "审片与制作",
+    "purpose": "为作品制作原创声音、旁白和音效。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · audiogen"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "nggaigc",
+    "category": "审片与制作",
+    "purpose": "查询可用的内容生成流程、费用和执行记录。",
+    "edition": "index",
+    "source": "NGGAIGC · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "story-director",
+    "category": "脚本与摄影",
+    "purpose": "把故事推进拆到场景、角色行动与镜头。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "chinese-aesthetic-video-director",
+    "category": "脚本与摄影",
+    "purpose": "用中式构图、留白和运动设计画面。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "eastern-colossal-wonder-director",
+    "category": "脚本与摄影",
+    "purpose": "以人物尺度和景别变化呈现东方奇观。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "eastern-dream-director",
+    "category": "脚本与摄影",
+    "purpose": "用色彩、光影和空间连接梦境片段。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "eastern-megastructure-director",
+    "category": "脚本与摄影",
+    "purpose": "规划大型东方建筑的空间层次与运镜。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "light-fresh-short-film",
+    "category": "脚本与摄影",
+    "purpose": "为清新短片设计自然光和人物动作。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "phone-vlog",
+    "category": "脚本与摄影",
+    "purpose": "用手机视角规划日常记录的机位与过渡。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "retro-dv-daily-director",
+    "category": "脚本与摄影",
+    "purpose": "用家用摄像机的质感组织生活片段。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "surreal-cinematic-keyframe-director",
+    "category": "脚本与摄影",
+    "purpose": "设计超现实场景的关键帧与镜头连续性。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "travel-wedding-video-director",
+    "category": "脚本与摄影",
+    "purpose": "围绕旅拍地点安排婚礼镜头和情绪变化。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "korean-girlgroup-casting-cn",
+    "category": "脚本与摄影",
+    "purpose": "为虚构舞台角色设计造型差异与组合风格。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "longform-script-novel-expert",
+    "category": "脚本与摄影",
+    "purpose": "梳理长篇故事的角色线、冲突和分集节奏。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "vertical-comic-drama-v5-1",
+    "category": "脚本与摄影",
+    "purpose": "把情节改编为适合竖屏观看的漫画短剧。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "universal-film-storyboarding",
+    "category": "脚本与摄影",
+    "purpose": "将剧本拆成镜头表，注明景别和行动。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "storyboard-grid-3x3",
+    "category": "脚本与摄影",
+    "purpose": "用九格分镜预览镜头顺序和连续动作。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "film-camera-prompts",
+    "category": "脚本与摄影",
+    "purpose": "描述镜头焦段、胶片质感和曝光意图。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "camera-motion-prompt-optimizer",
+    "category": "脚本与摄影",
+    "purpose": "明确摄影机起点、运动路线及末帧构图。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "natural-light-master",
+    "category": "脚本与摄影",
+    "purpose": "按时段规划自然光的方向、强弱与阴影。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "cold-light-master",
+    "category": "脚本与摄影",
+    "purpose": "规划自然主义打光和极简构图，控制场景反差。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "imagegen",
+    "category": "视觉素材与动画",
+    "purpose": "根据文字和获准参考图创建或修改图片。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置",
+      "Codex 插件 · imagegen"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "image-prompt-director",
+    "category": "视觉素材与动画",
+    "purpose": "把视觉需求写成主体、构图、光线和细节说明。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "image-style-presets",
+    "category": "视觉素材与动画",
+    "purpose": "为一组画面提供可复用的风格设置。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "asset-inspiration-creator",
+    "category": "视觉素材与动画",
+    "purpose": "从项目主题扩展道具、场景和人物灵感。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "character-multi-view-expressions",
+    "category": "视觉素材与动画",
+    "purpose": "规划同一人物的多角度表情参考。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "character-three-view",
+    "category": "视觉素材与动画",
+    "purpose": "为角色准备正面、侧面和背面设计。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "scene-multi-view",
+    "category": "视觉素材与动画",
+    "purpose": "为同一场景规划不同机位的一致空间关系。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "song-dynasty-set-design",
+    "category": "视觉素材与动画",
+    "purpose": "组织宋代题材的布景、色彩和道具参考。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "seedance-prompt-optimizer",
+    "category": "视觉素材与动画",
+    "purpose": "调整 Seedance 镜头描述的顺序和动作约束。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "seedance-video-prompt",
+    "category": "视觉素材与动画",
+    "purpose": "将创意写成可分段的 Seedance 视频提示词。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "kling-3-prompting",
+    "category": "视觉素材与动画",
+    "purpose": "为可灵视频整理主体、运镜和时序描述。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "s-tier-asset-extraction",
+    "category": "视觉素材与动画",
+    "purpose": "从剧本中提取待制作的角色和场景清单。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "xiangpan-parser",
+    "category": "视觉素材与动画",
+    "purpose": "把动画制作香盘表整理成结构化镜头信息。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "auto-summons-composer",
+    "category": "视觉素材与动画",
+    "purpose": "将原画与动画张数填入合成传票。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "csp-batch-export",
+    "category": "视觉素材与动画",
+    "purpose": "批量导出 Clip Studio Paint 制作文件的画面。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "csp-sheet-counter",
+    "category": "视觉素材与动画",
+    "purpose": "按层统计动画工程中的原画与动画张数。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "workrally-batch-production",
+    "category": "视觉素材与动画",
+    "purpose": "为 WorkRally 准备批次分镜、素材和场景任务。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "WorkBuddy 商店"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "social-auto-upload",
+    "category": "多平台发布",
+    "purpose": "统一整理不同平台的发布文件与任务入口。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "douyin-delete-all-works",
+    "category": "多平台发布",
+    "purpose": "抖音作品批量清理工具。仅登记用途，涉及不可逆操作。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "alipay-upload",
+    "category": "多平台发布",
+    "purpose": "准备支付宝生活号的视频发布。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "baijiahao-upload",
+    "category": "多平台发布",
+    "purpose": "核对百家号账号并安排视频发布。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "bilibili-upload",
+    "category": "多平台发布",
+    "purpose": "为哔哩哔哩核对投稿账号和视频。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "dayu-upload",
+    "category": "多平台发布",
+    "purpose": "整理大鱼号文章、视频及定时任务。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "douyin-upload",
+    "category": "多平台发布",
+    "purpose": "准备抖音视频或图文作品的上传。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "facebook-upload",
+    "category": "多平台发布",
+    "purpose": "管理 Facebook 个人主页的视频与图文。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "hupu-upload",
+    "category": "多平台发布",
+    "purpose": "准备虎扑视频及封面。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "instagram-upload",
+    "category": "多平台发布",
+    "purpose": "整理 Instagram 短片、单图和轮播。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "kuaishou-upload",
+    "category": "多平台发布",
+    "purpose": "准备快手视频与图文作品的发布。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "meta-upload",
+    "category": "多平台发布",
+    "purpose": "为 Facebook 公共主页安排图文与视频排期。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "tencent-upload",
+    "category": "多平台发布",
+    "purpose": "整理视频号草稿、视频发布和定时任务。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "tiktok-upload",
+    "category": "多平台发布",
+    "purpose": "准备 TikTok 视频及发布信息。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "weibo-upload",
+    "category": "多平台发布",
+    "purpose": "核对微博视频与封面后安排投稿。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "xueqiu-upload",
+    "category": "多平台发布",
+    "purpose": "准备雪球文章和不同格式的正文。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "youtube-upload",
+    "category": "多平台发布",
+    "purpose": "安排 YouTube 视频上传、可见性和发布时间。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "zhihu-upload",
+    "category": "多平台发布",
+    "purpose": "准备知乎文章或视频，按链接核对作品。",
+    "edition": "index",
+    "source": "dreammis/social-auto-upload",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/dreammis/social-auto-upload",
+    "guide": null
+  },
+  {
+    "id": "documents",
+    "category": "文档与协作",
+    "purpose": "编辑或生成有明确结构和版式的文字文档。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · documents"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "pdf",
+    "category": "文档与协作",
+    "purpose": "读取和检查 PDF 的版面与内容。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pdf"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "spreadsheets",
+    "category": "文档与协作",
+    "purpose": "为报表组织数据、计算公式和图表。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · spreadsheets"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "excel-live-control",
+    "category": "文档与协作",
+    "purpose": "在已打开的 Excel 工作簿里查看和调整表格。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · spreadsheets"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "presentations",
+    "category": "文档与协作",
+    "purpose": "编排汇报幻灯片及讲述顺序。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · presentations"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "visualize",
+    "category": "文档与协作",
+    "purpose": "把比较关系或变化趋势做成直观的图表。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · visualize"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "google-drive",
+    "category": "文档与协作",
+    "purpose": "在 Google 云端硬盘中定位文件和文件夹。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · google-drive"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "google-drive-comments",
+    "category": "文档与协作",
+    "purpose": "核对云端文件评论、回复和待处理意见。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · google-drive"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "google-docs",
+    "category": "文档与协作",
+    "purpose": "编辑协作文档的正文和结构。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · google-drive"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "google-sheets",
+    "category": "文档与协作",
+    "purpose": "汇总共享表格中的行列数据与公式。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · google-drive"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "google-slides",
+    "category": "文档与协作",
+    "purpose": "更新共享演示文稿的页面内容。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · google-drive"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "lark-base",
+    "category": "文档与协作",
+    "purpose": "查阅和组织飞书多维表格的字段与记录。",
+    "edition": "index",
+    "source": "飞书 CLI · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "lark-shared",
+    "category": "文档与协作",
+    "purpose": "核对飞书命令行连接状态与权限前提。",
+    "edition": "index",
+    "source": "飞书 CLI · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "maintain-space",
+    "category": "文档与协作",
+    "purpose": "检查协作空间的内容是否需要维护。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pages"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "manage-schedules",
+    "category": "文档与协作",
+    "purpose": "管理协作空间中的周期安排。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pages"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "organize-space",
+    "category": "文档与协作",
+    "purpose": "整理空间页面结构与导航层级。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pages"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "page-comments",
+    "category": "文档与协作",
+    "purpose": "查阅并处理协作页面上的评论。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pages"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "write-page",
+    "category": "文档与协作",
+    "purpose": "编写或更新协作页面。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · pages"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "sites",
+    "category": "文档与协作",
+    "purpose": "创建和发布有明确用途的站点。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · sites"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "sites-remix",
+    "category": "文档与协作",
+    "purpose": "在既有站点基础上调整页面和设计。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · sites"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "template-creator",
+    "category": "文档与协作",
+    "purpose": "把重复出现的交付格式整理为模板。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · template-creator"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-analytics-dashboard",
+    "category": "办公模板",
+    "purpose": "用看板展示核心指标和趋势。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-business-review",
+    "category": "办公模板",
+    "purpose": "组织阶段目标、业务结果和后续行动。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-design-report",
+    "category": "办公模板",
+    "purpose": "展示设计依据、方案与取舍。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-experiment-analysis",
+    "category": "办公模板",
+    "purpose": "记录实验假设、对照、结果和限制。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-financial-budget",
+    "category": "办公模板",
+    "purpose": "比较预算分配与实际执行差异。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-investment-committee-memo",
+    "category": "办公模板",
+    "purpose": "汇总项目论据、风险及待决事项。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-legal-memorandum",
+    "category": "办公模板",
+    "purpose": "按事实、问题与分析整理法律备忘录。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-market-trends-report",
+    "category": "办公模板",
+    "purpose": "比较不同市场信号和变化趋势。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-minimal-letterhead",
+    "category": "办公模板",
+    "purpose": "为正式函件安排简洁抬头和署名。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-operating-calendar",
+    "category": "办公模板",
+    "purpose": "在日历上排布周期性经营动作。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-operating-review",
+    "category": "办公模板",
+    "purpose": "对照实际运营指标分析偏差与责任项。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-project-kickoff",
+    "category": "办公模板",
+    "purpose": "写清项目范围、分工和启动节点。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-project-tracker",
+    "category": "办公模板",
+    "purpose": "跟踪里程碑、负责人和阻塞。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-sales-pipeline",
+    "category": "办公模板",
+    "purpose": "按阶段整理销售机会及跟进进度。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-simple-dark-mode",
+    "category": "办公模板",
+    "purpose": "为演示内容套用简洁深色版式。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-simple-light-mode",
+    "category": "办公模板",
+    "purpose": "为演示内容套用简洁浅色版式。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-strategy-memorandum",
+    "category": "办公模板",
+    "purpose": "比较备选战略及其执行条件。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-system-design",
+    "category": "办公模板",
+    "purpose": "整理系统组件、边界和数据流。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-team-alignment",
+    "category": "办公模板",
+    "purpose": "对齐团队目标、分歧和已达成的决策。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "artifact-template-three-statement-forecast",
+    "category": "办公模板",
+    "purpose": "组织利润、现金流和资产负债预测的关联。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · openai-templates"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "apple-hig-foundations",
+    "category": "开发与界面",
+    "purpose": "按平台交互规范检查层级、导航和可访问性。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "design-taste-frontend",
+    "category": "开发与界面",
+    "purpose": "设计前端页面的信息层级、字体和响应式布局。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "ui-polish",
+    "category": "开发与界面",
+    "purpose": "检查界面的间距、组件一致性和交互状态。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "domain-modeling",
+    "category": "开发与界面",
+    "purpose": "统一业务术语和统计定义，记录关键决策。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "reverse-engineer-anything",
+    "category": "开发与界面",
+    "purpose": "整理获准研究对象的结构、文档与可观察行为。",
+    "edition": "index",
+    "source": "REA 项目 · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-core",
+    "category": "开发与界面",
+    "purpose": "组织动画起点、终点、节奏与缓动。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-frameworks",
+    "category": "开发与界面",
+    "purpose": "在网页框架中管理动画初始化和清理。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-performance",
+    "category": "开发与界面",
+    "purpose": "检查动画卡顿与不必要的重绘。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-plugins",
+    "category": "开发与界面",
+    "purpose": "为特定动效选择合适的 GSAP 插件。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-react",
+    "category": "开发与界面",
+    "purpose": "在 React 组件内安排动效生命周期。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-scrolltrigger",
+    "category": "开发与界面",
+    "purpose": "把滚动位置映射到动画的起止点。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-timeline",
+    "category": "开发与界面",
+    "purpose": "编排多个动画片段的先后与重叠。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "gsap-utils",
+    "category": "开发与界面",
+    "purpose": "用插值、范围转换等工具控制运动参数。",
+    "edition": "index",
+    "source": "GSAP · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "agent-desktop",
+    "category": "设备与技能管理",
+    "purpose": "操作桌面应用并核对界面变化。",
+    "edition": "index",
+    "source": "vercel-labs/agent-desktop",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/vercel-labs/agent-desktop",
+    "guide": null
+  },
+  {
+    "id": "agent-reach",
+    "category": "设备与技能管理",
+    "purpose": "为公开内容研究连接不同的信息源。",
+    "edition": "index",
+    "source": "Panniantong/Agent-Reach",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/Panniantong/Agent-Reach",
+    "guide": null
+  },
+  {
+    "id": "computer-use",
+    "category": "设备与技能管理",
+    "purpose": "根据屏幕或页面状态操作应用并检查结果。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex",
+      "Codex 插件 · computer-use"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "dsphere-agent",
+    "category": "设备与技能管理",
+    "purpose": "用 DSphere 浏览器梳理页面操作流程。",
+    "edition": "index",
+    "source": "DSphere · 工具标识",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "ego-browser",
+    "category": "设备与技能管理",
+    "purpose": "在用户指定的浏览器中定位和操作网页。",
+    "edition": "index",
+    "source": "Ego 浏览器 · 工具标识",
+    "entry": [
+      "Agents"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "pinky",
+    "category": "设备与技能管理",
+    "purpose": "在用户可见的手机上协助完成界面操作。",
+    "edition": "index",
+    "source": "DIYgod/pinky",
+    "entry": [
+      "Agents"
+    ],
+    "url": "https://github.com/DIYgod/pinky",
+    "guide": null
+  },
+  {
+    "id": "cocoloop",
+    "category": "设备与技能管理",
+    "purpose": "发现、安装和管理技能包。",
+    "edition": "index",
+    "source": "CatREFuse/cocoloop",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/CatREFuse/cocoloop",
+    "guide": null
+  },
+  {
+    "id": "find-skills",
+    "category": "设备与技能管理",
+    "purpose": "按目标检索可能合适的技能并比较来源。",
+    "edition": "index",
+    "source": "vercel-labs/skills",
+    "entry": [
+      "Agents",
+      "Codex",
+      "WorkBuddy"
+    ],
+    "url": "https://github.com/vercel-labs/skills",
+    "guide": null
+  },
+  {
+    "id": "skill-creator",
+    "category": "设备与技能管理",
+    "purpose": "将明确的任务步骤组织为可复用技能。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "skill-installer",
+    "category": "设备与技能管理",
+    "purpose": "从选定来源安装技能。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "plugin-management",
+    "category": "设备与技能管理",
+    "purpose": "查找插件并核对连接情况。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · plugin-management"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "create-statusline",
+    "category": "设备与技能管理",
+    "purpose": "配置终端底部的运行状态信息。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "openai-docs",
+    "category": "设备与技能管理",
+    "purpose": "查阅 OpenAI 产品或开发文档。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "match-settings-to-the-task",
+    "category": "设备与技能管理",
+    "purpose": "按工作需求核对 Codex 设置。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "review-agent",
+    "category": "设备与技能管理",
+    "purpose": "以只读方式检查代码缺陷和回归风险。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 内置"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "plan",
+    "category": "设备与技能管理",
+    "purpose": "把要求转成分步计划和验收条件。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · plan"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "create-pet",
+    "category": "设备与技能管理",
+    "purpose": "创建工作区的虚拟伙伴。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · work-pets"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "pets",
+    "category": "设备与技能管理",
+    "purpose": "管理或查阅现有虚拟伙伴。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · work-pets"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "update-pet",
+    "category": "设备与技能管理",
+    "purpose": "更新既有虚拟伙伴的外观或设定。",
+    "edition": "index",
+    "source": "随附或商店条目",
+    "entry": [
+      "Codex 插件 · work-pets"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "buddy-gas-station-checkin",
+    "category": "设备与技能管理",
+    "purpose": "查看 WorkBuddy 每日签到和积分领取情况。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "loomy-quota-bridge",
+    "category": "设备与技能管理",
+    "purpose": "记录 WorkBuddy 和 Loomy 的额度衔接工具，兼容性待核。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "reversible-file-organizer",
+    "category": "设备与技能管理",
+    "purpose": "整理本地文件时保留原位置和回退依据。",
+    "edition": "index",
+    "source": "svan · 文件署名",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "agent-local-memory-keeper",
+    "category": "知识与决策",
+    "purpose": "保留已核对结论、纠错记录和替代关系。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "delivery-no-pseudoblock",
+    "category": "知识与决策",
+    "purpose": "交付前排查可以自行解决却被误当阻塞的事项。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "tudoujie-methods",
+    "category": "知识与决策",
+    "purpose": "按场景选工作方法，再将交付结果与原要求逐项比对。",
+    "edition": "index",
+    "source": "土豆姐方法库 · 工具标识",
+    "entry": [
+      "Agents",
+      "Claude",
+      "Codex",
+      "Gemini",
+      "WorkBuddy"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "grill-with-docs",
+    "category": "知识与决策",
+    "purpose": "用分轮提问澄清目标并记录重要取舍。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "grilling",
+    "category": "知识与决策",
+    "purpose": "通过追问检验方案中的关键假设。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "cangjie-skill",
+    "category": "知识与决策",
+    "purpose": "把书籍或长内容整理成可重复使用的方法。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "decision-heuristics",
+    "category": "知识与决策",
+    "purpose": "用决策原则比较不确定情况下的备选路径。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "hourly-rate-time",
+    "category": "知识与决策",
+    "purpose": "按时间投入比较亲自处理和委托的价值。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "naval-almanack",
+    "category": "知识与决策",
+    "purpose": "从个人成长与决策方法集中选阅读主题。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "productize-yourself",
+    "category": "知识与决策",
+    "purpose": "把个人经验拆成可重复交付的产品或服务。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "reading-metaskill",
+    "category": "知识与决策",
+    "purpose": "规划阅读主题、选材和理解方式。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "screen-detox",
+    "category": "知识与决策",
+    "purpose": "识别无目的屏幕使用并制定调整办法。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "wealth-structure",
+    "category": "知识与决策",
+    "purpose": "分析时间、技能与长期积累之间的关系。",
+    "edition": "index",
+    "source": "kangarooking/cangjie-skill",
+    "entry": [
+      "Codex"
+    ],
+    "url": "https://github.com/kangarooking/cangjie-skill",
+    "guide": null
+  },
+  {
+    "id": "zhinang-yuanzhuo-6",
+    "category": "知识与决策",
+    "purpose": "从六个视角比较方案并保留分歧。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "caveman",
+    "category": "知识与决策",
+    "purpose": "用短句优先表达关键事实。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "megacave",
+    "category": "知识与决策",
+    "purpose": "用简洁文言改写说明，保留技术名词。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  },
+  {
+    "id": "ultracave",
+    "category": "知识与决策",
+    "purpose": "将信息压缩成尽量少且不重复的要点。",
+    "edition": "index",
+    "source": "上游待核",
+    "entry": [
+      "Codex"
+    ],
+    "url": null,
+    "guide": null
+  }
+]
